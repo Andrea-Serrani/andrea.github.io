@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Andrea Serrani</title>
+    <meta name="description" content="Write to Andrea Serrani for projects and collaborations.">
+    <!-- Google Fonts: Space Grotesk for headings, Inter for text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+    <!-- our stylesheet, shared by every page -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/interactive.css">
+    <link rel="stylesheet" href="css/data.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+
+    <header>
+      <a href="index.html">Andrea Serrani</a>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch light / dark theme">Theme</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+
+      <nav id="main-nav">
+        <ul>
+          <!-- from another page, anchors need the file name too -->
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Contact me</h1>
+      <p>Fill in the form and I will answer within two days.</p>
+
+      <!--
+        action = where the data goes (a script on a server)
+        method = GET (data in the URL) or POST (data in the request body)
+        Without a server, the browser simply shows the data in the URL with GET.
+      -->
+      <!-- novalidate: we validate with JavaScript to show our own messages -->
+      <form id="contact-form" action="#" method="POST" novalidate>
+
+        <p>
+          <!-- label for = input id → click the label, the field gets focus -->
+          <label for="name">Name</label><br>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <span class="error" id="name-error"></span>
+        </p>
+
+        <p>
+          <label for="surname">Surname</label><br>
+          <input type="text" id="surname" name="surname" placeholder="Your surname" required>
+          <span class="error" id="surname-error"></span>
+        </p>
+
+        <p>
+          <!-- type="email" = free validation + @ key on phones -->
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <span class="error" id="email-error"></span>
+        </p>
+
+        <p>
+          <label for="subject">Subject</label><br>
+          <select id="subject" name="subject">
+            <option value="">Choose…</option>
+            <option value="project">A new project</option>
+            <option value="collaboration">A collaboration</option>
+            <option value="other">Something else</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="6" cols="40" placeholder="Write here…"></textarea>
+        </p>
+
+        <!-- fieldset + legend group related radio buttons -->
+        <fieldset>
+          <legend>How did you find me?</legend>
+          <input type="radio" id="found-search" name="found" value="search">
+          <label for="found-search">Search engine</label><br>
+          <input type="radio" id="found-social" name="found" value="social">
+          <label for="found-social">Social network</label><br>
+          <input type="radio" id="found-friend" name="found" value="friend">
+          <label for="found-friend">A friend</label>
+        </fieldset>
+
+        <p>
+          <input type="checkbox" id="privacy" name="privacy" value="yes" required>
+          <label for="privacy">I accept the privacy policy</label>
+          <span class="error" id="privacy-error"></span>
+        </p>
+
+        <button type="submit">Send</button>
+        <p class="success" hidden>Thank you! I will answer within two days.</p>
+      </form>
+    </main>
+
+    <footer>
+      <p>© <span class="year">2026</span> Andrea Serrani</p>
+    </footer>
+
+  </body>
+</html>

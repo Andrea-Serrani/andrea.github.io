@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Bakery website",
+    "year": 2025,
+    "category": "web",
+    "image": "img/project-01.svg",
+    "alt": "Home page of a bakery website",
+    "text": "A one-page site for a local bakery: menu, opening hours and a map.",
+    "url": "https://example.com"
+  },
+  {
+    "title": "Poster series",
+    "year": 2024,
+    "category": "graphic",
+    "image": "img/project-02.svg",
+    "alt": "A series of three colourful event posters",
+    "text": "Three posters for a music festival, designed and then adapted for the web.",
+    "url": "https://example.com"
+  },
+  {
+    "title": "Recipe app",
+    "year": 2026,
+    "category": "web",
+    "image": "img/project-03.svg",
+    "alt": "Mobile screens of a recipe app",
+    "text": "A small concept for a recipe app, from the wireframe to the HTML prototype.",
+    "url": "https://example.com"
+  },
+  {
+    "title": "Brand identity",
+    "year": 2026,
+    "category": "graphic",
+    "image": "img/project-02.svg",
+    "alt": "Logo and colour palette of a coffee brand",
+    "text": "Logo, palette and typography for a small coffee roaster.",
+    "url": "https://example.com"
+  },
+  {
+    "title": "Museum landing page",
+    "year": 2025,
+    "category": "web",
+    "image": "img/project-01.svg",
+    "alt": "Landing page of a museum exhibition",
+    "text": "A landing page for a temporary exhibition, with a ticket call to action.",
+    "url": "https://example.com"
+  }
+]

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrea Serrani — Web Developer</title>
+    <meta name="description" content="Portfolio of Andrea Serrani, student of Web Development at H-FARM College.">
+    <!-- Google Fonts: Space Grotesk for headings, Inter for text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+    <!-- our stylesheet, shared by every page -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/interactive.css">
+    <link rel="stylesheet" href="css/data.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+
+    <!-- HEADER: logo / name + main navigation -->
+    <header>
+      <a href="index.html">Andrea Serrani</a>
+
+      <!-- NEW: buttons controlled by JavaScript -->
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch light / dark theme">Theme</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+
+      <nav id="main-nav">
+        <ul>
+          <!-- anchor links: #id scrolls to the element with that id -->
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- MAIN: the unique content of this page (only one per page) -->
+    <main>
+
+      <section id="about">
+        <h1>Hi, I am Andrea Serrani</h1>
+        <p>I am a student of <strong>Web Development</strong> at H-FARM College.
+          I like clean interfaces, typography and code that is <em>easy to read</em>.</p>
+        <p>Before coding I studied graphic design, so I care a lot about details.</p>
+        <img src="img/portrait.svg" alt="Portrait of Andrea Serrani smiling" width="320" height="320">
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <!-- NEW: filter buttons; the cards are loaded from data/projects.json -->
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter is-active" data-filter="all">All</button>
+          <button type="button" class="filter" data-filter="web">Web</button>
+          <button type="button" class="filter" data-filter="graphic">Graphic</button>
+        </div>
+        <div class="cards"></div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <!-- unordered list: the order does not matter -->
+        <ul>
+          <li>HTML</li>
+          <li>CSS
+            <ul>
+              <li>Flexbox</li>
+              <li>Grid</li>
+            </ul>
+          </li>
+          <li>JavaScript (learning)</li>
+        </ul>
+
+        <h3>How I work</h3>
+        <!-- ordered list: the order matters -->
+        <ol>
+          <li>Understand the problem</li>
+          <li>Sketch and design</li>
+          <li>Develop</li>
+          <li>Test and publish</li>
+        </ol>
+      </section>
+
+    </main>
+
+    <!-- FOOTER: closing information -->
+    <footer>
+      <p>© <span class="year">2026</span> Andrea Serrani</p>
+      <ul>
+        <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </footer>
+
+  </body>
+</html>
